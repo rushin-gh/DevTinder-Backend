@@ -1,0 +1,23 @@
+{
+  "name": "node_devtinder",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.html",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rushin-gh/DevTinder-Backend.git"
+  },
+  "author": "Rushikesh Naikwadi",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rushin-gh/DevTinder-Backend/issues"
+  },
+  "homepage": "https://github.com/rushin-gh/DevTinder-Backend#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
